@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+data/
+*.csv
+*.pth
+*.pkl
+
+# Environments
+venv/
+.env
